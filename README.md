@@ -23,7 +23,7 @@ A complete **web-based Church Management System** developed using **PHP, MySQL, 
 - Track registrations
 - View upcoming events
 
-### Attendance Tracking
+### Attendance Track
 - Record attendance for services and events
 - Generate attendance reports
 - Monitor member participation
